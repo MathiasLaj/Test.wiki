@@ -1,4 +1,3 @@
-Welcome to the Test wiki!
 
 # Vejlederkontrakt
 
